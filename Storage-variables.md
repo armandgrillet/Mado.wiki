@@ -1,6 +1,3 @@
-#Variables utilisées dans chrome.storage.local :
-
-
 ###Taille des fenêtres :
 int lastX : dernière position de la fenêtre en X.
 
@@ -28,4 +25,4 @@ string tempFileEntry : stockage du fichier Markdown ouvert si ouverture dans une
 
 string recentFile[1 à 7] : stockage du nom des 7 derniers fichiers ouverts.
 
-string recentFileId(1 à 7] : stockage des Id des derniers fichiers ouverts.
+string recentFileId[1 à 7] : stockage des Id des derniers fichiers ouverts.
