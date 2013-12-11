@@ -3,5 +3,6 @@ Welcome to Mado, a Markdown editor application. It works on Linux, Mac OS X and 
 This wiki is the main source of documentation for developers working with (or contributing to) Mado.
 
 ### Pages:
-* [Storage variables](https://github.com/ArmandGrillet/Mado/wiki/Storage-variables).
 * [Compilation](https://github.com/ArmandGrillet/Mado/wiki/Compilation).
+* [Old changelog](https://github.com/ArmandGrillet/Mado/wiki/Changelog).
+* [Storage variables](https://github.com/ArmandGrillet/Mado/wiki/Storage-variables).
