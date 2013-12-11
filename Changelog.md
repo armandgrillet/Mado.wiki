@@ -1,4 +1,7 @@
-###29 octobre 2013 : Création de la 0.1 released full.
+###31 octobre 2013 : Sortie de Mado 0.1 et fin du changelog (issues GitHub favorisées).
+
+###29 octobre 2013
+R : Création de la 0.1 released full.
 
 ###28 octobre 2013
 R : Derniers bugs résolus.
