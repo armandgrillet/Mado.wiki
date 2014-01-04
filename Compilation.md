@@ -5,6 +5,14 @@ When it's done open the Git shell, go on `path/to/mado/released` and write the c
 If you want to check or change compilation's running, open `Gruntfile.js` in `released`.
 
 ## JavaScript
+###Google Analytics
+We have to remove the `\\` for this code (in the onload.js part) to get the stats again:
+```javascript
+if (navigator.onLine)
+        initStats();
+```
+
+###Google Closure Compiler
 To compile the JavaScript we use [Google Closure Compiler](http://closure-compiler.appspot.com/home).
 We need to use @externs_url to forbid the renaming of Chrome and jQuery functions.
 
