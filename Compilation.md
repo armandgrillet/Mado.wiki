@@ -1,10 +1,10 @@
-## A new version.
+##A new version
 The first obvious thing is to copy all the content available in `projet` in a new repository `released/[number of version]/full`. 
 
 When it's done open the Git shell, go on `path/to/mado/released` and write the command `grunt` to get your minimized file.
 If you want to check or change compilation's running, open `Gruntfile.js` in `released`.
 
-## JavaScript
+##JavaScript
 ###Google Analytics
 We have to remove the `\\` for this code (in the onload.js part) to get the stats again:
 ```javascript
@@ -26,5 +26,8 @@ Example:
 yourCode();
 ```
 
-## CSS
+##CSS
 This website compiles well the CSS : [here](http://ganquan.info/yui/).
+
+##Sublime Text
+Type `Ctrl + J` to merge everything in one line.
