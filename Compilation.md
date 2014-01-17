@@ -26,11 +26,19 @@ Example:
 yourCode();
 ```
 
-##Sublime Text
-Type `Ctrl + J` to merge everything in one line.
-
 ##CSS
 This website compiles well the CSS : [here](http://ganquan.info/yui/).
 
 ##HTML
-A HTML page is on the projet (`released/rm-html_coms.html`) to remove the comments quickly.
+A HTML page openable with Chrome is on the projet (`released/rm-html_coms.html`) to remove the comments quickly.
+
+##Add the copyright and merge the lines
+###Property
+This message has to be added in every HTML/CSS/JS files written by A+A to be on the first and the second line:
+
+```
+Property of A+A (juridically known as Allan Rope and Armand Grillet). ALL RIGHTS RESERVED.
+See our Terms of Service in the "About" section for further information. 
+```
+
+The last thing to do is to merge the code (except the property message) in one line, select the code and type `Ctrl + J` in Sublime Text to do the trick.
