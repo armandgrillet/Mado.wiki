@@ -1,16 +1,16 @@
 ###jQuery
-2.0.3 / http://code.jquery.com/jquery-2.0.3.min.js
+2.0.3 / [https://github.com/jquery/jquery](https://github.com/jquery/jquery)
 
 ###Marked
-0.3.0 / https://raw.github.com/chjj/marked/master/lib/marked.js
+0.3.0 / [https://github.com/chjj/marked](https://github.com/chjj/marked)
 
 ###Mousetrap
-1.4.6 / https://raw.github.com/ccampbell/mousetrap/master/mousetrap.min.js 
+1.4.6 / [https://github.com/ccampbell/mousetrap](https://github.com/ccampbell/mousetrap)
 
-Line 937 changed.
+`"INPUT"==b.tagName||"SELECT"==b.tagName||"TEXTAREA"==b.tagName||b.isContentEditable` -> `"SELECT"==b.tagName`
 
 ###Countable : 
-2.0.1 / https://raw.github.com/RadLikeWhoa/Countable/master/Countable.js
+2.0.1 / [https://github.com/RadLikeWhoa/Countable](https://github.com/RadLikeWhoa/Countable)
 
 ###Google Analytics Bundle : 
-12/11/13 (version 1) / https://raw.github.com/GoogleChrome/chrome-platform-analytics/master/google-analytics-bundle.js
+1 / [https://github.com/GoogleChrome/chrome-platform-analytics/](https://github.com/GoogleChrome/chrome-platform-analytics/)
