@@ -7,7 +7,7 @@
 ###Mousetrap
 1.4.6 / [https://github.com/ccampbell/mousetrap](https://github.com/ccampbell/mousetrap)
 
-`"INPUT"==b.tagName||"SELECT"==b.tagName||"TEXTAREA"==b.tagName||b.isContentEditable` -> `"SELECT"==b.tagName`
+`"INPUT"==b.tagName||"SELECT"==b.tagName||"TEXTAREA"==b.tagName||b.isContentEditable` -> `"INPUT"==b.tagName||"SELECT"==b.tagName`
 
 ###Countable : 
 2.0.1 / [https://github.com/RadLikeWhoa/Countable](https://github.com/RadLikeWhoa/Countable)
