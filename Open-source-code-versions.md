@@ -2,7 +2,7 @@
 2.0.3 / http://code.jquery.com/jquery-2.0.3.min.js
 
 ###Marked
-09/01/13 (No version) / https://raw.github.com/chjj/marked/master/lib/marked.js
+0.3.0 / https://raw.github.com/chjj/marked/master/lib/marked.js
 
 ###Mousetrap
 1.4.5 / https://raw.github.com/ccampbell/mousetrap/master/mousetrap.min.js 
