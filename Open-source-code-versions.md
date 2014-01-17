@@ -5,12 +5,12 @@
 0.3.0 / https://raw.github.com/chjj/marked/master/lib/marked.js
 
 ###Mousetrap
-1.4.5 / https://raw.github.com/ccampbell/mousetrap/master/mousetrap.min.js 
+1.4.6 / https://raw.github.com/ccampbell/mousetrap/master/mousetrap.min.js 
 
-Line 915 and line 431 changed.
+Line 937 changed.
 
 ###Countable : 
 2.0.1 / https://raw.github.com/RadLikeWhoa/Countable/master/Countable.js
 
 ###Google Analytics Bundle : 
-12/11/13 (version 2) / https://raw.github.com/GoogleChrome/chrome-platform-analytics/master/google-analytics-bundle.js
+12/11/13 (version 1) / https://raw.github.com/GoogleChrome/chrome-platform-analytics/master/google-analytics-bundle.js
