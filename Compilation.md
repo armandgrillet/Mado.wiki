@@ -1,4 +1,4 @@
-##A new version
+##A new release
 The first obvious thing is to copy all the content available in `projet` in a new repository `released/[number of version]/full`. 
 
 When it's done open the Git shell, go on `path/to/mado/released` and write the command `grunt` to get your minimized file `mado.js`.
@@ -42,3 +42,9 @@ See our Terms of Service in the "About" section for further information.
 ```
 
 The last thing to do is to merge the code (except the property message) in one line, select the code and type `Ctrl + J` in Sublime Text to do the trick.
+
+##Check one more thing
+After checking everything on Mado, the last thing is to be "a new user". To do that:
+* Close Mado.
+* Go on the background page and write `chrome.storage.local.clear();` in the console. 
+* Launch Mado and check if everything is working. 
