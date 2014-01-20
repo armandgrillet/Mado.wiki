@@ -6,7 +6,7 @@ If you want to check or change compilation's running, open `released/Gruntfile.j
 
 ##JavaScript
 ###Google Analytics
-We have to remove the `\\` for this code (in the onload.js part) to get the stats again:
+We have to remove the `\\` for this code in the new mado.js to get the stats again:
 ```javascript
 if (navigator.onLine)
         initStats();
