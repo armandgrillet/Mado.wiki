@@ -17,3 +17,6 @@ Ajout de la compatibilité avec les fichiers en `.markdown` à cause de quelqu'u
 
 ###0.2.1.2 (20/01/14)
 Correction d'un énorme bug empêchant la sauvegarde d'un document plus court que l'ancien.
+
+###0.2.1.2 (24/01/14)
+Ajout d'un message d'introduction pour Mado afin de signaler l'utilisation de Google Analytics et d'améliorer la relation entre Mado et ses utillisateurs.
