@@ -32,7 +32,7 @@ if (navigator.onLine)
 ####Google Closure Compiler
 Use [Google Closure Compiler](http://closure-compiler.appspot.com/home) to compress the JavaScript.
 
-We need to use @externs_url to forbid the Chrome and jQuery functions renaming.
+Use `@externs_url` to forbid the Chrome and jQuery functions renaming.
 
 Example:
 ```javascript
@@ -48,11 +48,11 @@ yourCode();
 [This Website](http://ganquan.info/yui/) compresses CSS well.
 
 ###Compress the HTML
-You can find an HTML page openable with Chrome in `released/rm-html_coms.html` to quickly remove the comments.
+With Chrome, open this HTML page: `released/rm-html_coms.html`. Then, paste your HTML code in the first text area and click the "remove comments" button to get your uncommented HTML code.
 
-###Add the copyright and merge the lines
+###Code finalization
 ####Merge the lines
-Before adding the property message, we have to merge the code in one line. Select the code and type `Ctrl + J` in Sublime Text to do the trick.
+Before adding the property message, we have to merge the code in each file to a single line. Select the code and type `Ctrl + J` in Sublime Text to do the trick.
 
 ####Add the property message
 This message has to be added in every single HTML/CSS/JS file written by A+A (and only these files) to be on the first and the second line:
