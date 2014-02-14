@@ -1,12 +1,12 @@
 ##A new release
-The first obvious thing is to copy all the content available in `projet` in a new repository `released/[number of version]/full`. 
+The first obvious thing is to copy all the content available in `project` in a new repository `released/[number of version]/full`. 
 
-When it's done open the Git shell, go on `path/to/mado/released` and write the command `grunt` to get your minimized file `mado.js`.
+When it's done open the Git shell, go on `path/to/mado/released` and write the Command `grunt` to get your minimized file `mado.js`.
 If you want to check or change compilation's running, open `released/Gruntfile.js`.
 
 ##JavaScript
 ###Google Analytics
-We have to remove the `\\` for this code in the new mado.js to get the stats again:
+We have to remove the `\\` for this code in the new mado.js to get the stats running:
 ```javascript
 if (navigator.onLine)
         initStats();
@@ -27,24 +27,43 @@ yourCode();
 ```
 
 ##CSS
-This website compiles well the CSS : [here](http://ganquan.info/yui/).
+[This Website](http://ganquan.info/yui/) compiles CSS well.
 
 ##HTML
-A HTML page openable with Chrome is on the projet (`released/rm-html_coms.html`) to remove the comments quickly.
+You can find an HTML page openable with Chrome in `released/rm-html_coms.html` to quickly remove the comments.
 
 ##Add the copyright and merge the lines
+###Merge the lines
+Before adding the property message, we have to merge the code in one line. Select the code and type `Ctrl + J` in Sublime Text to do the trick.
+
 ###Property
-This message has to be added in every HTML/CSS/JS files written by A+A to be on the first and the second line:
+This message has to be added in every single HTML/CSS/JS file written by A+A to be on the first and the second line:
 
 ```
-Property of A+A (juridically known as Allan Rope and Armand Grillet). ALL RIGHTS RESERVED.
-See our Terms of Service in the "About" section for further information. 
+/* Property of A+A (juridically known as Allan Rope and Armand Grillet). ALL RIGHTS RESERVED.
+See our Terms of Service in the "About" section for further information. */
 ```
 
-The last thing to do is to merge the code (except the property message) in one line, select the code and type `Ctrl + J` in Sublime Text to do the trick.
+####Specific messages
+Specific message for `icons.css`:
+
+```
+/* Property of A+A (juridically known as Allan Rope and Armand Grillet). ALL RIGHTS RESERVED.
+See our Terms of Service in the "About" section for further information.
+Generated via IcoMoon (http://icomoon.io/app/). */
+```
+
+Specific message for `reset.css`:
+
+```
+/* http://meyerweb.com/eric/tools/css/reset/
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+```
 
 ##Check one more thing
-After checking everything on Mado, the last thing is to be "a new user". To do that:
-* Close Mado.
-* Go on the background page and write `chrome.storage.local.clear();` in the console. 
-* Launch Mado and check if everything is working. 
+After checking everything on Mado, we have to test it as a "new user". To do that:
+1. Close Mado.
+1. Go on the background page and write `chrome.storage.local.clear();` in the console.
+1. Launch Mado and check if everything is working.
