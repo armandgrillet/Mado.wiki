@@ -80,6 +80,7 @@ Specific message for `reset.css`:
 
 ##Test the entire compiled app
 After checking everything on Mado, we have to test it as a "new user". To do that:
+
 1. Close Mado.
 1. Go on the background page and write `chrome.storage.local.clear();` in the console.
 1. Launch Mado and check if everything is working.
