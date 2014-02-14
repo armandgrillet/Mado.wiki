@@ -4,16 +4,16 @@ Les bases de Mado sont là.
 ---
 
 ##0.2 (05/01/14)
-La version 0.2 a eu comme gros changements la surpression du frame et le remplacement de la textarea par un contenteditable (au prix de gros problèmes).
+La version 0.2 a eu comme gros changements la surpression du *frame* et le remplacement de la `textarea` par un `contenteditable` (au prix de gros problèmes).
 
 ###0.2.0.1 (07/01/14)
-La version 0.2.1 ajoute une disponibilité dans toutes les régions supportant le Chrome Web Store.
+Disponibilité de Mado dans toutes les régions supportant le Chrome Web Store.
 
 ##0.2.1 (19/01/14)
-Changements de l'interface (footer, frame des pages More) et amélioration du contenteditable (e.g. smart links).
+Changements de l'interface (*footer*, *frame* des pages *More*) et amélioration du `contenteditable` (ex. : *smart links*).
 
 ###0.2.1.1 (20/01/14)
-Ajout de la compatibilité avec les fichiers en `.markdown` à cause de quelqu'un sur le Chrome Web Store.
+Ajout de la compatibilité avec les fichiers en `.markdown` grâce à la remarque de quelqu'un sur le Chrome Web Store.
 
 ###0.2.1.2 (20/01/14)
 Correction d'un énorme bug empêchant la sauvegarde d'un document plus court que l'ancien.
