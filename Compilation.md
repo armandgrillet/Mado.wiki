@@ -30,7 +30,7 @@ if (navigator.onLine)
 ```
 
 ####Google Closure Compiler
-To compile the JavaScript we use [Google Closure Compiler](http://closure-compiler.appspot.com/home).
+Use [Google Closure Compiler](http://closure-compiler.appspot.com/home) to compress the JavaScript.
 
 We need to use @externs_url to forbid the Chrome and jQuery functions renaming.
 
@@ -45,7 +45,7 @@ yourCode();
 ```
 
 ###Compress the CSS
-[This Website](http://ganquan.info/yui/) compiles CSS well.
+[This Website](http://ganquan.info/yui/) compresses CSS well.
 
 ###Compress the HTML
 You can find an HTML page openable with Chrome in `released/rm-html_coms.html` to quickly remove the comments.
