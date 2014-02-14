@@ -10,7 +10,7 @@ La version 0.2 a eu comme gros changements la surpression du *frame* et le rempl
 Disponibilité de Mado dans toutes les régions supportant le Chrome Web Store.
 
 #0.2.1 (19/01/14)
-Changements de l'interface (*footer*, *frame* des pages *More*) et amélioration du `contenteditable` (ex. : *smart links*).
+Changements dans l'interface (*footer*, *frame* des pages *More*) et amélioration du `contenteditable` (ex. : *smart links*).
 
 ##0.2.1.1 (20/01/14)
 Ajout de la compatibilité avec les fichiers en `.markdown` grâce à la remarque de quelqu'un sur le Chrome Web Store.
@@ -19,4 +19,4 @@ Ajout de la compatibilité avec les fichiers en `.markdown` grâce à la remarqu
 Correction d'un énorme bug empêchant la sauvegarde d'un document plus court que l'ancien.
 
 ##0.2.1.3 (24/01/14)
-Ajout d'un message d'introduction pour Mado afin de signaler l'utilisation de Google Analytics et d'améliorer la relation entre Mado et ses utillisateurs.
+Ajout d'un message d'introduction pour Mado afin de signaler l'utilisation de Google Analytics et d'améliorer la relation entre Mado et ses utilisateurs.
