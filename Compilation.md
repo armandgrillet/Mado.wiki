@@ -1,20 +1,36 @@
-##A new release
-The first obvious thing is to copy all the content available in `project` in a new repository `released/[number of version]/full`. 
+##Test the entire current project app
+Before we start compiling, we have to check if everything is working fine.
 
-When it's done open the Git shell, go on `path/to/mado/released` and write the Command `grunt` to get your minimized file `mado.js`.
+##New release
+First, we have to copy all the content available in the `project/` repository in two new repositories named:
+
+* `released/[version number]/full/`
+* `released/[version number]/min/`
+
+The `[version number]/` repository makes it easier to keep track of Mado's consecutive release versions. Its nomenclature naturally enables a chronological list of all the release versions.
+
+The `full/` repository keeps the exact copy of Mado's files as they are in the `project/` repository at the time of the compilation. It is preserved unchanged in order to keep a readable code of this version.
+
+The `min/` repository will contain the release version of Mado, as installed by the user.
+
+**Never release a version of Mado from the `project/` repository itself:** the work space and the released product must always be separated.
+
+When it's done open the Git shell, go on `path/to/mado/released/` and write the Command `grunt` to get your minimized file `mado.js`.
 If you want to check or change compilation's running, open `released/Gruntfile.js`.
 
-##JavaScript
-###Google Analytics
-We have to remove the `\\` for this code in the new mado.js to get the stats running:
+##Compress the code
+###Compress the JavaScript
+####Google Analytics
+We have to remove the `//` for this code in the new mado.js to get the stats running:
 ```javascript
 if (navigator.onLine)
         initStats();
 ```
 
-###Google Closure Compiler
+####Google Closure Compiler
 To compile the JavaScript we use [Google Closure Compiler](http://closure-compiler.appspot.com/home).
-We need to use @externs_url to forbid the renaming of Chrome and jQuery functions.
+
+We need to use @externs_url to forbid the Chrome and jQuery functions renaming.
 
 Example:
 ```javascript
@@ -26,25 +42,25 @@ Example:
 yourCode();
 ```
 
-##CSS
+###Compress the CSS
 [This Website](http://ganquan.info/yui/) compiles CSS well.
 
-##HTML
+###Compress the HTML
 You can find an HTML page openable with Chrome in `released/rm-html_coms.html` to quickly remove the comments.
 
-##Add the copyright and merge the lines
-###Merge the lines
+###Add the copyright and merge the lines
+####Merge the lines
 Before adding the property message, we have to merge the code in one line. Select the code and type `Ctrl + J` in Sublime Text to do the trick.
 
-###Property
-This message has to be added in every single HTML/CSS/JS file written by A+A to be on the first and the second line:
+####Add the property message
+This message has to be added in every single HTML/CSS/JS file written by A+A (and only these files) to be on the first and the second line:
 
 ```
 /* Property of A+A (juridically known as Allan Rope and Armand Grillet). ALL RIGHTS RESERVED.
 See our Terms of Service in the "About" section for further information. */
 ```
 
-####Specific messages
+#####Specific messages
 Specific message for `icons.css`:
 
 ```
@@ -62,7 +78,7 @@ Specific message for `reset.css`:
 */
 ```
 
-##Check one more thing
+##Test the entire compiled app
 After checking everything on Mado, we have to test it as a "new user". To do that:
 1. Close Mado.
 1. Go on the background page and write `chrome.storage.local.clear();` in the console.
