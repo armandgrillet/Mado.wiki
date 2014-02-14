@@ -1,6 +1,8 @@
 ##Test the entire current project app
 Before we start compiling, we have to check if everything is working fine.
 
+Once it is done, we can start compiling.
+
 ##New release
 First, we have to copy all the content available in the `project/` repository in two new repositories named:
 
@@ -82,5 +84,5 @@ Specific message for `reset.css`:
 After checking everything on Mado, we have to test it as a "new user". To do that:
 
 1. Close Mado.
-1. Go on the background page and write `chrome.storage.local.clear();` in the console.
+1. Open the Chrome developer tools and write `chrome.storage.local.clear();` in the console.
 1. Launch Mado and check if everything is working.
