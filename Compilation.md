@@ -1,9 +1,9 @@
-##Test the entire current project app
+#Test the entire current project app
 Before we start compiling, we have to check if everything is working fine.
 
 Once it is done, we can start compiling.
 
-##New release
+#New release
 First, we have to copy all the content available in the `project/` repository in two new repositories named:
 
 * `released/[version number]/full/`
@@ -20,16 +20,16 @@ The `min/` repository will contain the release version of Mado, as installed by 
 When it's done open the Git shell, go on `path/to/mado/released/` and write the Command `grunt` to get your minimized file `mado.js`.
 If you want to check or change compilation's running, open `released/Gruntfile.js`.
 
-##Compress the code
-###Compress the JavaScript
-####Google Analytics
+#Compress the code
+##Compress the JavaScript
+###Google Analytics
 We have to remove the `//` for this code in the new mado.js to get the stats running:
 ```javascript
 if (navigator.onLine)
         initStats();
 ```
 
-####Google Closure Compiler
+###Google Closure Compiler
 Use [Google Closure Compiler](http://closure-compiler.appspot.com/home) to compress the JavaScript.
 
 Use `@externs_url` to forbid the Chrome and jQuery functions renaming.
@@ -44,17 +44,17 @@ Example:
 yourCode();
 ```
 
-###Compress the CSS
+##Compress the CSS
 [This Website](http://ganquan.info/yui/) compresses CSS well.
 
-###Compress the HTML
+##Compress the HTML
 With Chrome, open this HTML page: `released/rm-html_coms.html`. Then, paste your HTML code in the first text area and click the "remove comments" button to get your uncommented HTML code.
 
-###Code finalization
-####Merge the lines
+##Code finalization
+###Merge the lines
 Before adding the property message, we have to merge the code in each file to a single line. Select the code and type `Ctrl + J` in Sublime Text to do the trick.
 
-####Add the property message
+###Add the property message
 This message has to be added in every single HTML/CSS/JS file written by A+A (and only these files) to be on the first and the second line:
 
 ```
@@ -62,7 +62,7 @@ This message has to be added in every single HTML/CSS/JS file written by A+A (an
 See our Terms of Service in the "About" section for further information. */
 ```
 
-#####Specific messages
+####Specific messages
 Specific message for `icons.css`:
 
 ```
@@ -80,7 +80,7 @@ Specific message for `reset.css`:
 */
 ```
 
-##Test the entire compiled app
+#Test the entire compiled app
 After checking everything on Mado, we have to test it as a "new user". To do that:
 
 1. Close Mado.
