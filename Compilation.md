@@ -3,7 +3,9 @@ Before we start compiling, we have to check if everything is working fine.
 
 Once it is done, we can start compiling.
 
-#New release
+---
+
+#New release version
 First, we have to copy all the content available in the `project/` repository in two new repositories named:
 
 * `released/[version number]/full/`
@@ -19,6 +21,8 @@ The `min/` repository will contain the release version of Mado, as installed by 
 
 When it's done open the Git shell, go on `path/to/mado/released/` and write the Command `grunt` to get your minimized file `mado.js`.
 If you want to check or change compilation's running, open `released/Gruntfile.js`.
+
+---
 
 #Compress the code
 ##Compress the JavaScript
@@ -79,6 +83,8 @@ Specific message for `reset.css`:
    License: none (public domain)
 */
 ```
+
+---
 
 #Test the entire compiled app
 After checking everything on Mado, we have to test it as a "new user". To do that:
