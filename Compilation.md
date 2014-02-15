@@ -50,7 +50,7 @@ yourCode();
 ```
 
 ##Compress the CSS
-[This Website](http://ganquan.info/yui/) compresses CSS well.
+[YUI Compressor Online](http://ganquan.info/yui/) compresses CSS well.
 
 ##Compress the HTML
 With Chrome, open this HTML page: `released/rm-html_coms.html`. Then, paste your HTML code in the first text area and click the "remove comments" button to get your uncommented HTML code.
