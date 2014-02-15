@@ -19,7 +19,8 @@ The `min/` repository will contain the release version of Mado, as installed by 
 
 **Never release a version of Mado from the `project/` repository itself:** the work space and the released product must always be separated.
 
-When it's done open the Git shell, go on `path/to/mado/released/` and write the Command `grunt` to get your minimized file `mado.js`.
+When it's done, open the Git shell, go to `path/to/mado/released/` and write the Command `grunt` to get your minimized file `mado.js`.
+
 If you want to check or change compilation's running, open `released/Gruntfile.js`.
 
 ---
