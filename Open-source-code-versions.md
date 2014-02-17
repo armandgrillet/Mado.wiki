@@ -1,5 +1,5 @@
 ###jQuery
-2.0.3 / [https://github.com/jquery/jquery](https://github.com/jquery/jquery)
+2.1.0 / [https://github.com/jquery/jquery](https://github.com/jquery/jquery)
 
 ###Marked
 0.3.1 / [https://github.com/chjj/marked](https://github.com/chjj/marked)
