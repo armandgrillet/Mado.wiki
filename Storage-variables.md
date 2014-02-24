@@ -12,6 +12,8 @@ int lastHeight : dernière hauteur de la fenêtre.
 
 bool gfm : syntaxe Markdown voulue.
 
+bool highlighting : syntax-highlighting voulu.
+
 string displaySize : small, medium ou big.
 
 bool resize : true si l'utilisateur veut retourner à Both en agrandissant la fenêtre. 
