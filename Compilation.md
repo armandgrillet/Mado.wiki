@@ -55,6 +55,14 @@ yourCode();
 ##Compress the HTML
 With Chrome, open this HTML page: `released/rm-html_coms.html`. Then, paste your HTML code in the first text area and click the "remove comments" button to get your uncommented HTML code.
 
+Don't forget to replace the JS `<script>` reference tags with this single line:
+
+```javascript
+<script type="text/javascript" src="js/mado.js"></script>
+```
+
+**Never delete the `script` reference tags in the "Generic JS" section!** This is very important, those files won't be minified, so Mado won't work if you don't reference them anymore.
+
 ##Code finalization
 ###Merge the lines
 Before adding the property message, we have to merge the code in each file to a single line. Select the code and type `Ctrl + J` in Sublime Text to do the trick.
