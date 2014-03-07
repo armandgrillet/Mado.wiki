@@ -20,3 +20,9 @@ Correction d'un énorme bug empêchant la sauvegarde d'un document plus court qu
 
 ##0.2.1.3 (24/01/14)
 Ajout d'un message d'introduction pour Mado afin de signaler l'utilisation de Google Analytics et d'améliorer la relation entre Mado et ses utilisateurs.
+
+##0.2.2 (4/03/14)
+Changement du  style impossible lors d'un affichage juste Markdown. Fenêtre Markdown + HTML visible dès 1160px. Correction de bugs CSS.
+
+##0.2.2.1 (7/03/14)
+Correction de bugs concernant images et liens.
