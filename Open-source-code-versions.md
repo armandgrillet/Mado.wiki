@@ -2,7 +2,7 @@
 2.1.0 / [https://github.com/jquery/jquery](https://github.com/jquery/jquery)
 
 ###Marked
-0.3.1 / [https://github.com/chjj/marked](https://github.com/chjj/marked)
+0.3.2 / [https://github.com/chjj/marked](https://github.com/chjj/marked)
 
 ###Mousetrap
 1.4.6 / [https://github.com/ccampbell/mousetrap](https://github.com/ccampbell/mousetrap)
