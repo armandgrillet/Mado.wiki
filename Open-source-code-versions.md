@@ -10,7 +10,7 @@
 `"INPUT"==b.tagName||"SELECT"==b.tagName||"TEXTAREA"==b.tagName||b.isContentEditable` -> `"INPUT"==b.tagName||"SELECT"==b.tagName`
 
 ###Countable : 
-2.0.1 / [https://github.com/RadLikeWhoa/Countable](https://github.com/RadLikeWhoa/Countable)
+2.0.2 / [https://github.com/RadLikeWhoa/Countable](https://github.com/RadLikeWhoa/Countable)
 
 ###Google Analytics Bundle : 
-1 / [https://github.com/GoogleChrome/chrome-platform-analytics/](https://github.com/GoogleChrome/chrome-platform-analytics/)
+2 / [https://github.com/GoogleChrome/chrome-platform-analytics/](https://github.com/GoogleChrome/chrome-platform-analytics/)
