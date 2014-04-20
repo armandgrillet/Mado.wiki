@@ -50,6 +50,9 @@ Example:
 yourCode();
 ```
 
+###Compress the JS files for "More"
+All the pages are linked to `more-close-button.js`, but because of this construction we cannot use it as an independant library when it's compilated. So we have to create new JS files with all the JS for each More section and compile it. E.g `settings.js` in `min` = `more-close-button.js` + `settings.js` + `settings-onload.js` in `full`.
+
 ##Compress the CSS
 [YUI Compressor Online](http://ganquan.info/yui/) compresses CSS well.
 
