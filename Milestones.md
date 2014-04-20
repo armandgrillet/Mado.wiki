@@ -26,3 +26,9 @@ Changement du  style impossible lors d'un affichage juste Markdown. Fenêtre Mar
 
 ##0.2.2.1 (7/03/14)
 Correction de bugs concernant images et liens.
+
+---
+
+##0.3 (21/04/14)
+Mise à jour visant à corriger tous les points abordés par nos utilisateurs et par nous même : ajout de Print, nouvelles icônes, scroll aynschrone, gestion des images en ligne, gestion du @2x, gestion des tableaux. 
+Cette mise à jour revient aussi à une textarea pour une stabilité améliorée. Moins de librairies sont utilisées que dans la 0.2 afin d'améliorer la rapidité de Mado et le code a été amélioré que ce soit au niveau du CSS ou du JS.
