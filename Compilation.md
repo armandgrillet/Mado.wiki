@@ -44,6 +44,7 @@ Example:
 // ==ClosureCompiler==
 // @compilation_level ADVANCED_OPTIMIZATIONS
 // @externs_url http://closure-compiler.googlecode.com/git/contrib/externs/chrome_extensions.js
+// @externs_url http://closure-compiler.googlecode.com/git/contrib/externs/google_analytics_api.js
 // @externs_url http://closure-compiler.googlecode.com/git/contrib/externs/jquery-1.9.js
 // ==/ClosureCompiler==
 yourCode();
