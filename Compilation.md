@@ -8,7 +8,7 @@ Once it is done, we can start compiling.
 #New release version
 First, we have to copy all the content available in the `min/` folder.
 
-**Never release a version of Mado from the `srcc/` repository itself:** the work space and the released product must always be separated.
+**Never release a version of Mado from the `src/` repository itself:** the work space and the released product must always be separated.
 
 When it's done, open the Git shell, go to `path/to/builder/` and write the Command `grunt` to get your minimized file `mado.js` in the `min/` folder.
 
