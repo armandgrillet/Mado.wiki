@@ -6,22 +6,13 @@ Once it is done, we can start compiling.
 ---
 
 #New release version
-First, we have to copy all the content available in the `project/` repository in two new repositories named:
+First, we have to copy all the content available in the `min/` folder.
 
-* `released/[version number]/full/`
-* `released/[version number]/min/`
+**Never release a version of Mado from the `srcc/` repository itself:** the work space and the released product must always be separated.
 
-The `[version number]/` repository makes it easier to keep track of Mado's consecutive release versions. Its nomenclature naturally enables a chronological list of all the release versions.
+When it's done, open the Git shell, go to `path/to/builder/` and write the Command `grunt` to get your minimized file `mado.js` in the `min/` folder.
 
-The `full/` repository keeps the exact copy of Mado's files as they are in the `project/` repository at the time of the compilation. It is preserved unchanged in order to keep a readable code of this version.
-
-The `min/` repository will contain the release version of Mado, as installed by the user.
-
-**Never release a version of Mado from the `project/` repository itself:** the work space and the released product must always be separated.
-
-When it's done, open the Git shell, go to `path/to/mado/released/` and write the Command `grunt` to get your minimized file `mado.js`.
-
-If you want to check or change compilation's running, open `released/Gruntfile.js`.
+If you want to check or change compilation's running, open `builder/Gruntfile.js`.
 
 ---
 
