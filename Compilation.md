@@ -5,27 +5,15 @@ Once it is done, we can start compiling.
 
 ---
 
-#New release version
-First, we have to copy all the content available in the `min/` folder.
+#Grunt
+Open the Shell, then type `cd path/to/the/builder/repository`.
 
-**Never release a version of Mado from the `src/` repository itself:** the work space and the released product must always be separated.
+Type `grunt`.
 
-When it's done, open the Git shell, go to `path/to/builder/` and write the Command `grunt` to get your minimized file `mado.js` in the `min/` folder.
+Your `min` folder is here and all the HTML/CSS is ready for production.
 
-If you want to check or change compilation's running, open `builder/Gruntfile.js`.
-
----
-
-#Compress the code
-##Compress the JavaScript
-###Google Analytics
-We have to remove the `//` for this code in the new mado.js to get the stats running:
-```javascript
-if (navigator.onLine)
-        initStats();
-```
-
-###Google Closure Compiler
+#Compress the JavaScript
+##Google Closure Compiler
 Use [Google Closure Compiler](http://closure-compiler.appspot.com/home) to compress the JavaScript.
 
 Use `@externs_url` to forbid the Chrome and jQuery functions renaming.
@@ -41,52 +29,14 @@ Example:
 yourCode();
 ```
 
-###Compress the JS files for "More"
-All the pages are linked to `more-close-button.js`, but because of this construction we cannot use it as an independant library when it's compilated. So we have to create new JS files with all the JS for each More section and compile it. E.g. `settings.js` in `min` = `more-close-button.js` + `settings.js` + `settings-onload.js` in `full`.
-
-##Compress the CSS
-[YUI Compressor Online](http://ganquan.info/yui/) compresses CSS well.
-
-##Compress the HTML
-With Chrome, open this HTML page: `released/rm-html_coms.html`. Then, paste your HTML code in the first text area and click the "remove comments" button to get your uncommented HTML code.
-
-Don't forget to replace the JS `<script>` reference tags with this single line:
-
-```javascript
-<script type="text/javascript" src="js/mado.js"></script>
-```
-
-**Never delete the `script` reference tags in the "Generic JS" section!** This is very important, those files won't be minified, so Mado won't work if you don't reference them anymore.
-
-##Code finalization
-###Merge the lines
-Before adding the property message, we have to merge the code in each file to a single line. Select the code and type `Ctrl + J` in Sublime Text to do the trick.
-
-###Add the property message
-This message has to be added in every single HTML/CSS/JS file written by A+A (and only these files) to be on the first and the second line:
-
-```
-/* Property of A+A (juridically known as Allan Rope and Armand Grillet). ALL RIGHTS RESERVED.
-See our Terms of Service in the "About" section for further information. */
-```
-
-####Specific messages
-Specific message for `icons.css`:
-
-```
-/* Property of A+A (juridically known as Allan Rope and Armand Grillet). ALL RIGHTS RESERVED.
-See our Terms of Service in the "About" section for further information.
-Generated via IcoMoon (http://icomoon.io/app/). */
-```
-
-Specific message for `reset.css`:
-
-```
-/* http://meyerweb.com/eric/tools/css/reset/
-   v2.0 | 20110126
-   License: none (public domain)
-*/
-```
+Many functions linked to third-party libraries are fucked up with Closure Compiler, we have to manually debug them. Critical points:
+* The properties of `chrome.fileSystem.chooseEntry` like `suggestedName`.
+* `marked.setOptions` and the property `gfm` linked to this library.
+* `Countable.once`
+* `counter.characters` and `counter.words`
+* Functions linked to the background page such as `backgroundPage.newBounds(chrome.app.window.current().getBounds());`
+* The properties of `chrome.mediaGalleries.getMediaFileSystems` like `interactive`.
+* All the functions linked to `service` and `tracker`.
 
 ---
 
