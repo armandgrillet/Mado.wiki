@@ -1,3 +1,6 @@
+###Countable : 
+2.1.0 / [https://github.com/RadLikeWhoa/Countable](https://github.com/RadLikeWhoa/Countable)
+
 ###jQuery
 2.1.3 / [https://github.com/jquery/jquery](https://github.com/jquery/jquery)
 
@@ -9,5 +12,5 @@
 
 `"INPUT"==b.tagName||"SELECT"==b.tagName||"TEXTAREA"==b.tagName||b.isContentEditable` -> `"INPUT"==b.tagName||"SELECT"==b.tagName`
 
-###Countable : 
-2.1.0 / [https://github.com/RadLikeWhoa/Countable](https://github.com/RadLikeWhoa/Countable)
+###RangyInputs
+1.2.0 / [https://github.com/timdown/rangyinputs](https://github.com/timdown/rangyinputs)
