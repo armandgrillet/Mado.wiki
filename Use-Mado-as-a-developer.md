@@ -11,13 +11,13 @@
 Mado is composed of two main pages: the background page and `mado.html`. First thing to check, `mado.html`:
 
 1. Reproduce the bug.
-2. Right click in the window where the bug is and click on "Inspect the element".
+2. Right click in the window of Mado and click on "Inspect the element".
 3. A new window (Developer Tools) is now opened, click on the "Console" tab and copy-paste the error(s) somewhere.
 ![TLDR;](http://i.imgur.com/Ni1SPA8.png)
 
 Last but not least, the background page:
 
-1. Right click in the window where the bug is and click on "Inspect the background page".
+1. Right click in the window of Mado and click on "Inspect the background page".
 2. A new window (Developer Tools) is now opened, click on the "Console" tab and copy-paste the error(s) somewhere.
 
 Now that you checked all the errors, [post an issue](https://github.com/ArmandGrillet/Mado/issues/new) with the problem and the error(s) you copy-pasted from the console. Thank you!
